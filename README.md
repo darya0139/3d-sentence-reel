@@ -32,7 +32,8 @@ https://github.com/darya0139/3d-sentence-reel
 </div>
 
 ```
-بەو سکیلە دروستی بکە: 3d-sentence-reel
+بەو سکیلە دروستی بکە:
+3d-sentence-reel
 ```
 
 <div dir="rtl">
