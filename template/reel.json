@@ -1,0 +1,22 @@
+{
+  "video": "clip.mp4",
+  "end": 12.4,
+  "palette": "olive",
+  "font": null,
+  "speaker": { "gray": true, "cropBottom": 0.0 },
+  "brand": { "credit": "دیزاین و مۆنتاژ", "name": "Your Name", "site": "yoursite.com" },
+  "scenes": [
+    {
+      "at": 0,
+      "ground": "dark",
+      "speaker": 0.8,
+      "text": [{ "lines": [
+        { "tone": "soft",   "words": [[0.6, "یەکەم"], [0.9, "وشە"]] },
+        { "tone": "hero",   "words": [[1.4, "گەورە"]] },
+        { "tone": "accent", "words": [[2.0, "کۆتایی"]] }
+      ] }]
+    },
+    { "at": 3.6, "ground": "light", "object": "chain", "hit": 4.4,
+      "text": [{ "lines": [{ "tone": "hero", "words": [[4.3, "ئازادی"]] }] }] }
+  ]
+}
